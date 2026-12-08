@@ -1,5 +1,6 @@
 name: Treinamento GitHub Actions
 run-name: ${{ github.actor }} executando testes de CI 🚀
+
 on: [push]
 
 jobs:
